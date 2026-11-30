@@ -10,97 +10,97 @@
     {
       "id": "chzzk",
       "status": "ok",
-      "fetchedAt": "2026-11-29T19:31:14.451Z",
+      "fetchedAt": "2026-11-30T01:36:54.750Z",
       "rankings": [
         {
           "rank": 1,
-          "gameId": "Minecraft",
-          "gameName": "마인크래프트",
-          "viewerCount": 10554,
-          "broadcastCount": 4,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/Minecraft",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyMzEyMTFfMTM3/MDAxNzAyMjgyNjI1MDgw.Ozu1fi3gdfyooyBjO_SGXJBDqRWgDFLlmWAFZg6qYIUg.rlnppQX9tMgn2nvgjhXwqsJhfktN23Gdjj09CgJ--BYg.JPEG/104.%EB%A7%88%EC%9D%B8%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8_%EC%99%84%EC%84%B1%EB%B3%B8_%EC%9D%B4%EB%8B%AC%EB%8B%98.jpg"
-        },
-        {
-          "rank": 2,
-          "gameId": "Grand_Theft_Auto_VI",
-          "gameName": "GTA 6",
-          "viewerCount": 9579,
-          "broadcastCount": 5,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/Grand_Theft_Auto_VI",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjA2MzBfMTgg/MDAxNzgyNzk2MDM2NTIy.T-8O2xw4h62Uyh4IIoQQJ7N4Mu46HQ--0IDQhzqoOSAg.iZz5iaJp8HjKIoAUN6fQ0e75LsyOMXDSLM6UnQ2QstMg.PNG/gta6_%ED%8F%AC%EC%8A%A4%ED%84%B0.png"
-        },
-        {
-          "rank": 3,
-          "gameId": "League_of_Legends",
-          "gameName": "리그 오브 레전드",
-          "viewerCount": 4701,
-          "broadcastCount": 8,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/League_of_Legends",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjExMDZfMjA2/MDAxNzkzOTQxNjMzMTMz.1fc-ae2RkPs2EOPuGVeevA49u8Y0dsUOeMW_8KsO9kcg.bv1X9kUqmAF-yx562XsJffKAcNDQh7eVHXxrX1HPOc8g.JPEG/IMG_6183.jpg"
-        },
-        {
-          "rank": 4,
-          "gameId": "AzurPromilia",
-          "gameName": "아주르 프로밀리아",
-          "viewerCount": 1699,
-          "broadcastCount": 7,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/AzurPromilia",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjEwMjNfNDQg/MDAxNzkyNzMyNzM5NTI2.RAmEPO711x52Ogg9-fNcKKyqkH5dizcnD_df3k1SPK0g.3jT5gPyvryTq4feGvZ2erzNjOv9q6Ap5pgdZS1ZSPxkg.JPEG/%EB%8F%84%EC%82%B0%EC%86%8C%EC%98%A5_A%EC%95%88300x400.jpg"
-        },
-        {
-          "rank": 5,
-          "gameId": "DEAD_BY_DAYLIGHT",
-          "gameName": "데드 바이 데이라이트",
-          "viewerCount": 1321,
-          "broadcastCount": 2,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/DEAD_BY_DAYLIGHT",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyMzEyMTNfNjQg/MDAxNzAyNDMxMTEyNDEz.2lPNjTnR3k_6Y9R9pLpEdIDRK_N07MRHXAXumlUu0esg.JuvDTkCSnR8-AtRg8oWpoRdyr77kAZnUOVXY_B264x0g.JPEG/393.%EB%8D%B0%EB%93%9C_%EB%B0%94%EC%9D%B4_%EB%8D%B0%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8A%B8_%EC%99%84%EC%84%B1%EB%B3%B8_%EC%84%9D%EC%A7%80%EC%97%B0.jpg"
-        },
-        {
-          "rank": 6,
           "gameId": "various_games",
           "gameName": "종합 게임",
-          "viewerCount": 981,
+          "viewerCount": 3255,
           "broadcastCount": 3,
           "categoryUrl": "https://chzzk.naver.com/category/GAME/various_games",
           "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/category_poster_various_games.png"
         },
         {
-          "rank": 7,
-          "gameId": "XCOM_Enemy_Unknown",
-          "gameName": "엑스컴: 에너미 언노운",
-          "viewerCount": 934,
+          "rank": 2,
+          "gameId": "World_of_Warcraft_Forever",
+          "gameName": "월드 오브 워크래프트: 포에버",
+          "viewerCount": 991,
+          "broadcastCount": 11,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/World_of_Warcraft_Forever",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjA5MTdfMTMx/MDAxNzg5NjI5NDAyMDg4.nj7BHIEWhhSc7OoeGspwSPtLO49U0yO6W9riLHD76Dog.0FgztmyUhar5XxRRMU_X0VcsfsIvNfsjox-ovt0ZX4Qg.PNG/%EC%9B%94%EB%93%9C_%EC%98%A4%EB%B8%8C_%EC%9B%8C%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8_%ED%8F%AC%EC%97%90%EB%B2%84.png"
+        },
+        {
+          "rank": 3,
+          "gameId": "Teamfight_Tactics",
+          "gameName": "전략적 팀 전투",
+          "viewerCount": 772,
+          "broadcastCount": 3,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/Teamfight_Tactics",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjExMjBfMjkz/MDAxNzk1MTU5MDIyODc4.VX8GqpUyF3Q9UtXVaxhsoZw2WRrTuoohHqhQTgHxPFcg.kuFsJFo-cDCG1nCoriMOzOW8oxVXIQGiF_HtuiW-PNUg.JPEG/TFT_ST1926_SocialChannelUpdates_KR_Soop-BoxArt_300x400_Final_SCha.jpg"
+        },
+        {
+          "rank": 4,
+          "gameId": "League_of_Legends",
+          "gameName": "리그 오브 레전드",
+          "viewerCount": 680,
+          "broadcastCount": 6,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/League_of_Legends",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjExMDZfMjA2/MDAxNzkzOTQxNjMzMTMz.1fc-ae2RkPs2EOPuGVeevA49u8Y0dsUOeMW_8KsO9kcg.bv1X9kUqmAF-yx562XsJffKAcNDQh7eVHXxrX1HPOc8g.JPEG/IMG_6183.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "Path_of_Exile",
+          "gameName": "패스 오브 엑자일",
+          "viewerCount": 580,
           "broadcastCount": 1,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/XCOM_Enemy_Unknown",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNDA0MjlfMTQx/MDAxNzE0MzgzNjIxMzE3.zDXeIv45l3OIqGefnmpePemqOgnRzuiWPlDwoJNvexUg.L3rrNGKogiFt59qEFTi7dBqskrEgq_D_MfARJILlznAg.PNG/%EC%97%91%EC%8A%A4%EC%BB%B4_%EC%97%90%EB%84%88%EB%AF%B8_%EC%96%B8%EB%85%B8%EC%9A%B4.png"
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/Path_of_Exile",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyMzEyMTJfMTc1/MDAxNzAyMzQzNzEyNDk0.fsM1He3KGhDHMt74lILrLuyEwhikxd0nHMjN4vbaZ7kg.vM6LrFratbGkY6-f8W8wxqvLm0ajIzd5qanC6CdWlMog.JPEG/330.%ED%8C%A8%EC%8A%A4_%EC%98%A4%EB%B8%8C_%EC%97%91%EC%9E%90%EC%9D%BC_%EC%99%84%EC%84%B1%EB%B3%B8_%EC%84%9D%EC%A7%80%EC%97%B0.jpg"
+        },
+        {
+          "rank": 6,
+          "gameId": "Black_Survival_Eternal_Return",
+          "gameName": "이터널 리턴",
+          "viewerCount": 471,
+          "broadcastCount": 8,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/Black_Survival_Eternal_Return",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjExMTJfODUg/MDAxNzk0NDUyNjMzMjA1.Qmz7MNUQQdbkWEYmcvyhBauqfXtMqhd3YvESRbnNTcog.OcocfXFY2I5SFFlXbdIEUyx31hLofqYIO1n6JIke0l4g.PNG/23.%EB%84%A4%EC%9D%B4%EB%B2%84_%EC%B9%98%EC%A7%80%EC%A7%81__%ED%8F%AC%EC%8A%A4%ED%84%B0%ED%98%95_%ED%83%80%EC%9D%B4%ED%8B%80_%EC%9D%B4%EB%AF%B8%EC%A7%80_300_x_400_S13.png"
+        },
+        {
+          "rank": 7,
+          "gameId": "Hearthstone",
+          "gameName": "하스스톤",
+          "viewerCount": 465,
+          "broadcastCount": 2,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/Hearthstone",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyMzEyMTFfMTMw/MDAxNzAyMjYzOTcxODEw.6At1k1szPdaJGrMlfuCpbXoPbucYUu2mMN6GXZjrLe0g.7LUSzf7ZURcfQGIxGSkKaca0NEPB5VjtwDkKZF_GrTgg.JPEG/162.%ED%95%98%EC%8A%A4%EC%8A%A4%ED%86%A4_%EC%99%84%EC%84%B1%EB%B3%B8_%EC%9D%B4%EB%8B%AC%EB%8B%98.jpg"
         },
         {
           "rank": 8,
-          "gameId": "There_Is_No_Game_Wrong_Dimension",
-          "gameName": "이건 게임이 아닙니다",
-          "viewerCount": 693,
-          "broadcastCount": 1,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/There_Is_No_Game_Wrong_Dimension",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNDAyMjlfMTc2/MDAxNzA5MTg3NjE1NzA5.bUkwyau-RjxinFhMA4uVYGogPljV_jeaVEatE3dPrGog.-DEJUQDcTXjWlgh1YSKyVIbq9xTA-G9i3Q0k6BjYI9Ag.PNG/%EB%8D%B0%EC%96%B4_%EC%9D%B4%EC%A6%88_%EB%85%B8_%EA%B2%8C%EC%9E%84.png"
+          "gameId": "AzurPromilia",
+          "gameName": "아주르 프로밀리아",
+          "viewerCount": 366,
+          "broadcastCount": 3,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/AzurPromilia",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjEwMjNfNDQg/MDAxNzkyNzMyNzM5NTI2.RAmEPO711x52Ogg9-fNcKKyqkH5dizcnD_df3k1SPK0g.3jT5gPyvryTq4feGvZ2erzNjOv9q6Ap5pgdZS1ZSPxkg.JPEG/%EB%8F%84%EC%82%B0%EC%86%8C%EC%98%A5_A%EC%95%88300x400.jpg"
         },
         {
           "rank": 9,
-          "gameId": "Project_Zomboid",
-          "gameName": "프로젝트 좀보이드",
-          "viewerCount": 510,
-          "broadcastCount": 3,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/Project_Zomboid",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyMzEyMTRfNzkg/MDAxNzAyNTIxMjgxOTM3.lS02jjjw5luKt1bDND1DV806CGRwGQMNutV1HuvbguQg.qO4G0CqxUhhun48-sxv14Q-pe8bTWlgrBDiZjndkYWsg.JPEG/141.%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%A2%80%EB%B3%B4%EC%9D%B4%EB%93%9C_%EC%99%84%EC%84%B1%EB%B3%B8_%EC%9D%B4%EC%9D%80%EC%A0%95.jpg"
+          "gameId": "Valorant",
+          "gameName": "발로란트",
+          "viewerCount": 320,
+          "broadcastCount": 1,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/Valorant",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjA5MDdfOTIg/MDAxNzg4NzQ2Njg4MjU5.lXRBRuqFdvpTJZNRSPFGHR8odpn2BL2dmOL7FotddEYg.z0ZsavsfYmNrfr3ZqrfzlsjjKU-AqUsgHW5u_3xijZIg.PNG/%EB%B0%9C%EB%A1%9C%EB%9E%80%ED%8A%B8_%ED%8F%AC%EC%8A%A4%ED%84%B0.png"
         },
         {
           "rank": 10,
-          "gameId": "WutheringWaves",
-          "gameName": "명조:워더링 웨이브",
-          "viewerCount": 455,
-          "broadcastCount": 2,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/WutheringWaves",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjExMTJfNzUg/MDAxNzk0NDU1NjQwMDYx.UmbAvQHR4ucuVDHdnw5GOTUASqsUMxDicfGOTsYVtw0g.QaPeJEyvyWgaXQzJ2t2d4T8EHoFoXOV0KzpodVbrY4cg.PNG/300x400.png"
+          "gameId": "The_Kingdom_of_the_Wind",
+          "gameName": "바람의나라",
+          "viewerCount": 197,
+          "broadcastCount": 1,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/The_Kingdom_of_the_Wind",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyMzEyMTNfMjI1/MDAxNzAyNDMzMTExOTE5.hOW6mSkLw5uuTFcf0PXRliPoaIg2TxyEgic-ref9-xYg.vKA02LGMuivS9V0jX6r9T9b3NSLg2gC0yOgjQ89JttYg.JPEG/416.%EB%B0%94%EB%9E%8C%EC%9D%98%EB%82%98%EB%9D%BC_%EC%99%84%EC%84%B1%EB%B3%B8_%EC%9D%B4%EB%8B%AC%EB%8B%98.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-11-29T19:31:15.205Z",
+      "fetchedAt": "2026-11-30T01:36:55.085Z",
       "rankings": [
         {
           "rank": 1,
           "gameId": "1867279146",
           "gameName": "Grand Theft Auto VI",
-          "viewerCount": 137405,
-          "broadcastCount": 14,
+          "viewerCount": 166276,
+          "broadcastCount": 20,
           "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20VI",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-144x192.jpg"
         },
         {
           "rank": 2,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 43686,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
+          "gameId": "516575",
+          "gameName": "VALORANT",
+          "viewerCount": 94832,
+          "broadcastCount": 11,
+          "categoryUrl": "https://www.twitch.tv/directory/game/VALORANT",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
         },
         {
           "rank": 3,
           "gameId": "18122",
           "gameName": "World of Warcraft",
-          "viewerCount": 36849,
-          "broadcastCount": 5,
+          "viewerCount": 29705,
+          "broadcastCount": 4,
           "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
         },
         {
           "rank": 4,
-          "gameId": "460630",
-          "gameName": "Rainbow Six Siege",
-          "viewerCount": 26061,
+          "gameId": "313444",
+          "gameName": "Crypt of the NecroDancer",
+          "viewerCount": 14228,
           "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Rainbow%20Six%20Siege",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/460630-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Crypt%20of%20the%20NecroDancer",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/313444_IGDB-144x192.jpg"
         },
         {
           "rank": 5,
-          "gameId": "722422729",
-          "gameName": "$cam With Your Friends",
-          "viewerCount": 25917,
+          "gameId": "33214",
+          "gameName": "Fortnite",
+          "viewerCount": 10415,
           "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/%24cam%20With%20Your%20Friends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/722422729_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
         },
         {
           "rank": 6,
-          "gameId": "1753787976",
-          "gameName": "ROB RUN",
-          "viewerCount": 21557,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 7,
           "gameId": "1264310518",
           "gameName": "Marvel Rivals",
-          "viewerCount": 19908,
-          "broadcastCount": 2,
+          "viewerCount": 9750,
+          "broadcastCount": 1,
           "categoryUrl": "https://www.twitch.tv/directory/game/Marvel%20Rivals",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1264310518_IGDB-144x192.jpg"
         },
         {
+          "rank": 7,
+          "gameId": "21779",
+          "gameName": "League of Legends",
+          "viewerCount": 9378,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
+        },
+        {
           "rank": 8,
-          "gameId": "516575",
-          "gameName": "VALORANT",
-          "viewerCount": 18450,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/VALORANT",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
+          "gameId": "27471",
+          "gameName": "Minecraft",
+          "viewerCount": 9202,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
         },
         {
           "rank": 9,
-          "gameId": "70001252",
-          "gameName": "Flick",
-          "viewerCount": 16143,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Flick",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/70001252_IGDB-144x192.jpg"
+          "gameId": "1753787976",
+          "gameName": "ROB RUN",
+          "viewerCount": 6631,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "1702520304",
-          "gameName": "Path of Exile 2",
-          "viewerCount": 10556,
+          "gameId": "19619",
+          "gameName": "Tibia",
+          "viewerCount": 6172,
           "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
