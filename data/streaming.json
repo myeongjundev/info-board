@@ -10,97 +10,97 @@
     {
       "id": "chzzk",
       "status": "ok",
-      "fetchedAt": "2026-12-09T21:38:26.304Z",
+      "fetchedAt": "2026-12-10T10:46:02.948Z",
       "rankings": [
         {
           "rank": 1,
+          "gameId": "Project_Zomboid",
+          "gameName": "프로젝트 좀보이드",
+          "viewerCount": 29423,
+          "broadcastCount": 6,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/Project_Zomboid",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyMzEyMTRfNzkg/MDAxNzAyNTIxMjgxOTM3.lS02jjjw5luKt1bDND1DV806CGRwGQMNutV1HuvbguQg.qO4G0CqxUhhun48-sxv14Q-pe8bTWlgrBDiZjndkYWsg.JPEG/141.%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%A2%80%EB%B3%B4%EC%9D%B4%EB%93%9C_%EC%99%84%EC%84%B1%EB%B3%B8_%EC%9D%B4%EC%9D%80%EC%A0%95.jpg"
+        },
+        {
+          "rank": 2,
           "gameId": "Teamfight_Tactics",
           "gameName": "전략적 팀 전투",
-          "viewerCount": 10708,
-          "broadcastCount": 12,
+          "viewerCount": 19917,
+          "broadcastCount": 7,
           "categoryUrl": "https://chzzk.naver.com/category/GAME/Teamfight_Tactics",
           "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjExMjBfMjkz/MDAxNzk1MTU5MDIyODc4.VX8GqpUyF3Q9UtXVaxhsoZw2WRrTuoohHqhQTgHxPFcg.kuFsJFo-cDCG1nCoriMOzOW8oxVXIQGiF_HtuiW-PNUg.JPEG/TFT_ST1926_SocialChannelUpdates_KR_Soop-BoxArt_300x400_Final_SCha.jpg"
         },
         {
-          "rank": 2,
-          "gameId": "Minecraft",
-          "gameName": "마인크래프트",
-          "viewerCount": 2907,
-          "broadcastCount": 5,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/Minecraft",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyMzEyMTFfMTM3/MDAxNzAyMjgyNjI1MDgw.Ozu1fi3gdfyooyBjO_SGXJBDqRWgDFLlmWAFZg6qYIUg.rlnppQX9tMgn2nvgjhXwqsJhfktN23Gdjj09CgJ--BYg.JPEG/104.%EB%A7%88%EC%9D%B8%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8_%EC%99%84%EC%84%B1%EB%B3%B8_%EC%9D%B4%EB%8B%AC%EB%8B%98.jpg"
-        },
-        {
           "rank": 3,
-          "gameId": "League_of_Legends",
-          "gameName": "리그 오브 레전드",
-          "viewerCount": 2174,
-          "broadcastCount": 6,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/League_of_Legends",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjExMDZfMjA2/MDAxNzkzOTQxNjMzMTMz.1fc-ae2RkPs2EOPuGVeevA49u8Y0dsUOeMW_8KsO9kcg.bv1X9kUqmAF-yx562XsJffKAcNDQh7eVHXxrX1HPOc8g.JPEG/IMG_6183.jpg"
-        },
-        {
-          "rank": 4,
-          "gameId": "FINAL_FANTASY_RESONANCE",
-          "gameName": "파이널 판타지 레조넌스",
-          "viewerCount": 1779,
-          "broadcastCount": 1,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/FINAL_FANTASY_RESONANCE",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjA2MTBfMTM0/MDAxNzgxMDc3ODQ5MjY1.cZeMBHOoV36LuOak0fhXYk0__CGtdvpdyMsC04IErDAg.g9xRv3qseGLNxkyUheez8YAFf2dI_ITsxfax-5uLQvsg.PNG/%ED%8C%8C%EC%9D%B4%EB%84%90%ED%8C%90%ED%83%80%EC%A7%80%EB%A0%88%EC%A1%B0%EB%84%8C%EC%8A%A4_%ED%8F%AC%EC%8A%A4%ED%84%B0.png"
-        },
-        {
-          "rank": 5,
-          "gameId": "PUKEY_GODDESS_SHOT_TRICK",
-          "gameName": "퓨키 가디스 샷 트릭",
-          "viewerCount": 1776,
-          "broadcastCount": 2,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/PUKEY_GODDESS_SHOT_TRICK",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjEyMDlfMjEy/MDAxNzk2Nzk3NzczMzQ5.j7NpURKwUHZDSQGnHZxqyLG06v7-1LbwRp5gRIpIAFwg.wOp9PjwVa4cQp8GOynuH8Qm-L3XMC_8lq8lLsXzcwnEg.JPEG/PUKEY_GODDESS_SHOT_TRICK_300400.jpg"
-        },
-        {
-          "rank": 6,
-          "gameId": "ForgeTax",
-          "gameName": "포지택스",
-          "viewerCount": 803,
-          "broadcastCount": 2,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/ForgeTax",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjEwMTJfMjE4/MDAxNzkxNzk2OTMxNzgx.h_Wx8mqwe_-XHAYP6jUbI6Hk2xmHyJ7mxeSmjfWFcmUg.l9Mq7a70NBknrv-RquxAsn8rG7w8S9kaG_01bJR0n-Ug.PNG/%ED%8F%AC%EC%A7%80%ED%83%9D%EC%8A%A4.png"
-        },
-        {
-          "rank": 7,
           "gameId": "World_of_Warcraft_Forever",
           "gameName": "월드 오브 워크래프트: 포에버",
-          "viewerCount": 789,
-          "broadcastCount": 3,
+          "viewerCount": 10906,
+          "broadcastCount": 7,
           "categoryUrl": "https://chzzk.naver.com/category/GAME/World_of_Warcraft_Forever",
           "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjA5MTdfMTMx/MDAxNzg5NjI5NDAyMDg4.nj7BHIEWhhSc7OoeGspwSPtLO49U0yO6W9riLHD76Dog.0FgztmyUhar5XxRRMU_X0VcsfsIvNfsjox-ovt0ZX4Qg.PNG/%EC%9B%94%EB%93%9C_%EC%98%A4%EB%B8%8C_%EC%9B%8C%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8_%ED%8F%AC%EC%97%90%EB%B2%84.png"
         },
         {
+          "rank": 4,
+          "gameId": "League_of_Legends",
+          "gameName": "리그 오브 레전드",
+          "viewerCount": 10688,
+          "broadcastCount": 10,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/League_of_Legends",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjExMDZfMjA2/MDAxNzkzOTQxNjMzMTMz.1fc-ae2RkPs2EOPuGVeevA49u8Y0dsUOeMW_8KsO9kcg.bv1X9kUqmAF-yx562XsJffKAcNDQh7eVHXxrX1HPOc8g.JPEG/IMG_6183.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "Minecraft",
+          "gameName": "마인크래프트",
+          "viewerCount": 10519,
+          "broadcastCount": 10,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/Minecraft",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyMzEyMTFfMTM3/MDAxNzAyMjgyNjI1MDgw.Ozu1fi3gdfyooyBjO_SGXJBDqRWgDFLlmWAFZg6qYIUg.rlnppQX9tMgn2nvgjhXwqsJhfktN23Gdjj09CgJ--BYg.JPEG/104.%EB%A7%88%EC%9D%B8%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8_%EC%99%84%EC%84%B1%EB%B3%B8_%EC%9D%B4%EB%8B%AC%EB%8B%98.jpg"
+        },
+        {
+          "rank": 6,
+          "gameId": "Valorant",
+          "gameName": "발로란트",
+          "viewerCount": 7062,
+          "broadcastCount": 7,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/Valorant",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjA5MDdfOTIg/MDAxNzg4NzQ2Njg4MjU5.lXRBRuqFdvpTJZNRSPFGHR8odpn2BL2dmOL7FotddEYg.z0ZsavsfYmNrfr3ZqrfzlsjjKU-AqUsgHW5u_3xijZIg.PNG/%EB%B0%9C%EB%A1%9C%EB%9E%80%ED%8A%B8_%ED%8F%AC%EC%8A%A4%ED%84%B0.png"
+        },
+        {
+          "rank": 7,
+          "gameId": "manosaba",
+          "gameName": "마법소녀의 마녀재판",
+          "viewerCount": 4421,
+          "broadcastCount": 1,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/manosaba",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNTA3MjFfMjMy/MDAxNzUzMDc2MTcxNDk0.oBgxHknXDVcqHEyFK58wrDb9H3PdzRB_vNyp776BzDkg.knj9hYfP9CqPP4MAJJt_8561jRavL5VMhN7RKL5C8nYg.PNG/%EB%A7%88%EB%85%80%EC%9E%AC%ED%8C%90_%ED%8F%AC%EC%8A%A4%ED%84%B0.png"
+        },
+        {
           "rank": 8,
-          "gameId": "NIKKE_The_Goddess_of_Victory",
-          "gameName": "승리의 여신: 니케",
-          "viewerCount": 688,
-          "broadcastCount": 4,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/NIKKE_The_Goddess_of_Victory",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyMzEyMTFfMzkg/MDAxNzAyMjU5NjcxNjUy.FeTslrcVQB2YDH-uFcKchMkyP46N-1xRYk_kcKkOj5Ug.0ZoDCnFq2shGki8VTaFVzAIjf-ZNkDbI5o0Bqk6S7bMg.JPEG/1.%EC%8A%B9%EB%A6%AC%EC%9D%98%EC%97%AC%EC%8B%A0%EB%8B%88%EC%BC%80_%EC%99%84%EC%84%B1%EB%B3%B8_%EC%9D%B4%EC%9D%80%EC%A0%95.jpg"
+          "gameId": "various_games",
+          "gameName": "종합 게임",
+          "viewerCount": 3709,
+          "broadcastCount": 3,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/various_games",
+          "imageUrl": "https://ssl.pstatic.net/static/nng/glive/icon/category_poster_various_games.png"
         },
         {
           "rank": 9,
-          "gameId": "Black_Survival_Eternal_Return",
-          "gameName": "이터널 리턴",
-          "viewerCount": 436,
-          "broadcastCount": 7,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/Black_Survival_Eternal_Return",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjExMTJfODUg/MDAxNzk0NDUyNjMzMjA1.Qmz7MNUQQdbkWEYmcvyhBauqfXtMqhd3YvESRbnNTcog.OcocfXFY2I5SFFlXbdIEUyx31hLofqYIO1n6JIke0l4g.PNG/23.%EB%84%A4%EC%9D%B4%EB%B2%84_%EC%B9%98%EC%A7%80%EC%A7%81__%ED%8F%AC%EC%8A%A4%ED%84%B0%ED%98%95_%ED%83%80%EC%9D%B4%ED%8B%80_%EC%9D%B4%EB%AF%B8%EC%A7%80_300_x_400_S13.png"
+          "gameId": "Backrooms_Escape_Together",
+          "gameName": "백룸: 이스케이프 투게더",
+          "viewerCount": 2758,
+          "broadcastCount": 2,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/Backrooms_Escape_Together",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNDEyMjRfMjE3/MDAxNzM1MDE5MzUwNDg2.6zCyJ1rPcBgEmK5J_LhOhRtEZXOw9dezwlm4oJwL3y0g.FDm6mkkxcwAbtmRX5U3x8t9P-fNKUipei_KUZ82EI14g.PNG/%EB%B0%B1%EB%A3%B8_%ED%8F%AC%EC%8A%A4%ED%84%B0.png"
         },
         {
           "rank": 10,
-          "gameId": "A_Dance_of_Fire_and_Ice",
-          "gameName": "불과 얼음의 춤",
-          "viewerCount": 426,
-          "broadcastCount": 1,
-          "categoryUrl": "https://chzzk.naver.com/category/GAME/A_Dance_of_Fire_and_Ice",
-          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjA1MDRfMTQz/MDAxNzc3ODc5OTQxMTEz.yWDJDRDONi-GVFe7PTyzNBWYYj3lRuOQFLEviKyE8gQg.AQM4-wwuHgvbItX2TwZD1lvBLHTnvTiB1tPRj1UbG9Qg.PNG/%EB%B6%88%EA%B3%BC-%EC%96%BC%EC%9D%8C%EC%9D%98-%EC%B6%A4-300-400.png"
+          "gameId": "Dub_Night_Live",
+          "gameName": "더브 나이트 라이브",
+          "viewerCount": 1995,
+          "broadcastCount": 2,
+          "categoryUrl": "https://chzzk.naver.com/category/GAME/Dub_Night_Live",
+          "imageUrl": "https://nng-phinf.pstatic.net/MjAyNjExMTdfMTYw/MDAxNzk0ODk2MzUwNTk0.fUQButQUsKSJ6Ts8W8To92f30Pwxas8oBWMJWSaAnScg.a32P2861UxfRFg4naG_h_hw3eJ_JPI6SIyMAv2YSvVEg.PNG/%EB%8D%94%EB%B8%8C%EB%82%98%EC%9D%B4%ED%8A%B8%EB%9D%BC%EC%9D%B4%EB%B8%8C_%ED%8F%AC%EC%8A%A4%ED%84%B0.png"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
@@ -109,32 +109,32 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-09T21:38:26.894Z",
+      "fetchedAt": "2026-12-10T10:46:03.381Z",
       "rankings": [
         {
           "rank": 1,
           "gameId": "18122",
           "gameName": "World of Warcraft",
-          "viewerCount": 81745,
-          "broadcastCount": 10,
+          "viewerCount": 33683,
+          "broadcastCount": 9,
           "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
         },
         {
           "rank": 2,
-          "gameId": "30921",
-          "gameName": "Rocket League",
-          "viewerCount": 65574,
-          "broadcastCount": 8,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Rocket%20League",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/30921-144x192.jpg"
+          "gameId": "1832161062",
+          "gameName": "Movie Night",
+          "viewerCount": 29890,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Movie%20Night",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1832161062_IGDB-144x192.jpg"
         },
         {
           "rank": 3,
           "gameId": "1753787976",
           "gameName": "ROB RUN",
-          "viewerCount": 60425,
-          "broadcastCount": 6,
+          "viewerCount": 21727,
+          "broadcastCount": 4,
           "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
         },
@@ -142,64 +142,64 @@
           "rank": 4,
           "gameId": "21779",
           "gameName": "League of Legends",
-          "viewerCount": 23870,
-          "broadcastCount": 3,
+          "viewerCount": 17527,
+          "broadcastCount": 4,
           "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
         },
         {
           "rank": 5,
-          "gameId": "1867279146",
-          "gameName": "Grand Theft Auto VI",
-          "viewerCount": 23617,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20VI",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-144x192.jpg"
+          "gameId": "511224",
+          "gameName": "Apex Legends",
+          "viewerCount": 10709,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Apex%20Legends",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/511224-144x192.jpg"
         },
         {
           "rank": 6,
-          "gameId": "263490",
-          "gameName": "Rust",
-          "viewerCount": 22885,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Rust",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/263490_IGDB-144x192.jpg"
+          "gameId": "32982",
+          "gameName": "Grand Theft Auto V",
+          "viewerCount": 8947,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20V",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-144x192.jpg"
         },
         {
           "rank": 7,
-          "gameId": "33214",
-          "gameName": "Fortnite",
-          "viewerCount": 19157,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
-        },
-        {
-          "rank": 8,
-          "gameId": "1008402567",
-          "gameName": "Elevator",
-          "viewerCount": 18383,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Elevator",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1008402567_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 9,
-          "gameId": "512953",
-          "gameName": "ELDEN RING",
-          "viewerCount": 17994,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ELDEN%20RING",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/512953_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 10,
           "gameId": "515025",
           "gameName": "Overwatch",
-          "viewerCount": 17155,
+          "viewerCount": 7708,
           "broadcastCount": 3,
           "categoryUrl": "https://www.twitch.tv/directory/game/Overwatch",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/515025-144x192.jpg"
+        },
+        {
+          "rank": 8,
+          "gameId": "513143",
+          "gameName": "Teamfight Tactics",
+          "viewerCount": 7463,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Teamfight%20Tactics",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/513143-144x192.jpg"
+        },
+        {
+          "rank": 9,
+          "gameId": "999744789",
+          "gameName": "Night Plane",
+          "viewerCount": 7018,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Night%20Plane",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/999744789_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 10,
+          "gameId": "407314011",
+          "gameName": "Marathon",
+          "viewerCount": 6201,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Marathon",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/407314011_IGDB-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
