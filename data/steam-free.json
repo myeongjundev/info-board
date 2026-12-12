@@ -6,18 +6,7 @@
     "url": "https://store.steampowered.com/search/results/?query&start=0&count=50&dynamic_data=&sort_by=_ASC&maxprice=free&specials=1&hidef2p=1&category1=998&infinite=1&cc=KR&l=koreana",
     "warning": "문서화된 공개 API가 아닌 상점 검색 응답이다."
   },
-  "completedAt": "2026-12-11T16:30:38.915Z",
-  "giveaways": [
-    {
-      "appid": 204450,
-      "title": "Call of Juarez: Gunslinger",
-      "currency": "KRW",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/capsule_231x87.jpg?t=1794323968",
-      "storeUrl": "https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/?snr=1_7_7_2300_150_1",
-      "fetchedAt": "2026-12-11T16:30:38.915Z",
-      "endAt": null,
-      "originalWon": 16000
-    }
-  ],
+  "completedAt": "2026-12-12T08:48:50.649Z",
+  "giveaways": [],
   "freeWeekends": []
 }
