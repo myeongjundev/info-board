@@ -16131,102 +16131,6 @@
     },
     {
       "platformId": "twitch",
-      "fetchedAt": "2026-10-22T18:45:55.174Z",
-      "rankings": [
-        {
-          "rank": 1,
-          "gameId": "27471",
-          "gameName": "Minecraft",
-          "viewerCount": 97602,
-          "broadcastCount": 8,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 2,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 50374,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
-        },
-        {
-          "rank": 3,
-          "gameId": "18122",
-          "gameName": "World of Warcraft",
-          "viewerCount": 45508,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
-        },
-        {
-          "rank": 4,
-          "gameId": "510218",
-          "gameName": "Among Us",
-          "viewerCount": 43424,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Among%20Us",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/510218_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 5,
-          "gameId": "6521",
-          "gameName": "Grand Theft Auto: San Andreas",
-          "viewerCount": 32929,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%3A%20San%20Andreas",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/6521_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 6,
-          "gameId": "512953",
-          "gameName": "ELDEN RING",
-          "viewerCount": 28261,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ELDEN%20RING",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/512953_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 7,
-          "gameId": "1478650472",
-          "gameName": "Call of Duty: Modern Warfare 4",
-          "viewerCount": 26924,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Call%20of%20Duty%3A%20Modern%20Warfare%204",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1478650472_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 8,
-          "gameId": "516575",
-          "gameName": "VALORANT",
-          "viewerCount": 19772,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/VALORANT",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
-        },
-        {
-          "rank": 9,
-          "gameId": "673760473",
-          "gameName": "Crab Game",
-          "viewerCount": 18624,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Crab%20Game",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/673760473_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 10,
-          "gameId": "2132205352",
-          "gameName": "Deadlock",
-          "viewerCount": 14860,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Deadlock",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2132205352_IGDB-144x192.jpg"
-        }
-      ]
-    },
-    {
-      "platformId": "twitch",
       "fetchedAt": "2026-10-22T22:43:08.134Z",
       "rankings": [
         {
@@ -32200,6 +32104,102 @@
           "broadcastCount": 2,
           "categoryUrl": "https://www.twitch.tv/directory/game/Black%20Desert",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/386821_IGDB-144x192.jpg"
+        }
+      ]
+    },
+    {
+      "platformId": "twitch",
+      "fetchedAt": "2026-12-13T04:52:00.901Z",
+      "rankings": [
+        {
+          "rank": 1,
+          "gameId": "516575",
+          "gameName": "VALORANT",
+          "viewerCount": 71867,
+          "broadcastCount": 12,
+          "categoryUrl": "https://www.twitch.tv/directory/game/VALORANT",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
+        },
+        {
+          "rank": 2,
+          "gameId": "1702520304",
+          "gameName": "Path of Exile 2",
+          "viewerCount": 56806,
+          "broadcastCount": 12,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 3,
+          "gameId": "919012536",
+          "gameName": "Among Us",
+          "viewerCount": 52087,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Among%20Us",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/919012536_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 4,
+          "gameId": "513143",
+          "gameName": "Teamfight Tactics",
+          "viewerCount": 28795,
+          "broadcastCount": 6,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Teamfight%20Tactics",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/513143-144x192.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "18122",
+          "gameName": "World of Warcraft",
+          "viewerCount": 18425,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
+        },
+        {
+          "rank": 6,
+          "gameId": "21465",
+          "gameName": "osu!",
+          "viewerCount": 15190,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/osu!",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21465_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 7,
+          "gameId": "21779",
+          "gameName": "League of Legends",
+          "viewerCount": 14009,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
+        },
+        {
+          "rank": 8,
+          "gameId": "2132205352",
+          "gameName": "Deadlock",
+          "viewerCount": 12002,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Deadlock",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2132205352_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 9,
+          "gameId": "491931",
+          "gameName": "Escape from Tarkov",
+          "viewerCount": 11979,
+          "broadcastCount": 5,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Escape%20from%20Tarkov",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 10,
+          "gameId": "19619",
+          "gameName": "Tibia",
+          "viewerCount": 8274,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
         }
       ]
     }
