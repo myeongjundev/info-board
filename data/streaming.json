@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-13T20:17:49.718Z",
+      "fetchedAt": "2026-12-14T09:08:10.983Z",
       "rankings": [
         {
           "rank": 1,
-          "gameId": "30921",
-          "gameName": "Rocket League",
-          "viewerCount": 242940,
-          "broadcastCount": 15,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Rocket%20League",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/30921-144x192.jpg"
+          "gameId": "32982",
+          "gameName": "Grand Theft Auto V",
+          "viewerCount": 83331,
+          "broadcastCount": 11,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20V",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-144x192.jpg"
         },
         {
           "rank": 2,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 68353,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
+          "gameId": "1702520304",
+          "gameName": "Path of Exile 2",
+          "viewerCount": 39693,
+          "broadcastCount": 16,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
         },
         {
           "rank": 3,
           "gameId": "18122",
           "gameName": "World of Warcraft",
-          "viewerCount": 47270,
-          "broadcastCount": 7,
+          "viewerCount": 17755,
+          "broadcastCount": 3,
           "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
         },
         {
           "rank": 4,
-          "gameId": "1702520304",
-          "gameName": "Path of Exile 2",
-          "viewerCount": 45811,
-          "broadcastCount": 7,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
+          "gameId": "516575",
+          "gameName": "VALORANT",
+          "viewerCount": 9862,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/VALORANT",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
         },
         {
           "rank": 5,
-          "gameId": "1478650472",
-          "gameName": "Call of Duty: Modern Warfare 4",
-          "viewerCount": 43539,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Call%20of%20Duty%3A%20Modern%20Warfare%204",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1478650472_IGDB-144x192.jpg"
+          "gameId": "515025",
+          "gameName": "Overwatch",
+          "viewerCount": 7229,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Overwatch",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/515025-144x192.jpg"
         },
         {
           "rank": 6,
+          "gameId": "1673502163",
+          "gameName": "Silver Palace",
+          "viewerCount": 7174,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Silver%20Palace",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1673502163_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 7,
           "gameId": "1753787976",
           "gameName": "ROB RUN",
-          "viewerCount": 40363,
-          "broadcastCount": 3,
+          "viewerCount": 6566,
+          "broadcastCount": 1,
           "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
         },
         {
-          "rank": 7,
-          "gameId": "33214",
-          "gameName": "Fortnite",
-          "viewerCount": 26370,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
-        },
-        {
           "rank": 8,
-          "gameId": "27546",
-          "gameName": "World of Tanks",
-          "viewerCount": 25859,
+          "gameId": "1983051829",
+          "gameName": "Abyssal Lapidary",
+          "viewerCount": 6558,
           "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Tanks",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Abyssal%20Lapidary",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1983051829_IGDB-144x192.jpg"
         },
         {
           "rank": 9,
-          "gameId": "263490",
-          "gameName": "Rust",
-          "viewerCount": 18520,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Rust",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/263490_IGDB-144x192.jpg"
+          "gameId": "517159",
+          "gameName": "GUILTY GEAR -STRIVE-",
+          "viewerCount": 6405,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/GUILTY%20GEAR%20-STRIVE-",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/517159_IGDB-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "1948291062",
-          "gameName": "Put Out the Sun",
-          "viewerCount": 18447,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Put%20Out%20the%20Sun",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1948291062_IGDB-144x192.jpg"
+          "gameId": "491931",
+          "gameName": "Escape from Tarkov",
+          "viewerCount": 6284,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Escape%20from%20Tarkov",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
