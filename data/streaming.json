@@ -109,14 +109,14 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-17T21:28:36.579Z",
+      "fetchedAt": "2026-12-18T00:58:09.120Z",
       "rankings": [
         {
           "rank": 1,
           "gameId": "1867279146",
           "gameName": "Grand Theft Auto VI",
-          "viewerCount": 63363,
-          "broadcastCount": 4,
+          "viewerCount": 60644,
+          "broadcastCount": 5,
           "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20VI",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-144x192.jpg"
         },
@@ -124,7 +124,7 @@
           "rank": 2,
           "gameId": "30921",
           "gameName": "Rocket League",
-          "viewerCount": 51962,
+          "viewerCount": 49891,
           "broadcastCount": 2,
           "categoryUrl": "https://www.twitch.tv/directory/game/Rocket%20League",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/30921-144x192.jpg"
@@ -133,8 +133,8 @@
           "rank": 3,
           "gameId": "1702520304",
           "gameName": "Path of Exile 2",
-          "viewerCount": 45272,
-          "broadcastCount": 8,
+          "viewerCount": 49491,
+          "broadcastCount": 11,
           "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
         },
@@ -142,64 +142,64 @@
           "rank": 4,
           "gameId": "18122",
           "gameName": "World of Warcraft",
-          "viewerCount": 35419,
-          "broadcastCount": 4,
+          "viewerCount": 37240,
+          "broadcastCount": 6,
           "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
         },
         {
           "rank": 5,
-          "gameId": "735904419",
-          "gameName": "ARK: Survival Ascended",
-          "viewerCount": 32823,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ARK%3A%20Survival%20Ascended",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/735904419_IGDB-144x192.jpg"
+          "gameId": "33214",
+          "gameName": "Fortnite",
+          "viewerCount": 29542,
+          "broadcastCount": 5,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
         },
         {
           "rank": 6,
-          "gameId": "33214",
-          "gameName": "Fortnite",
-          "viewerCount": 27694,
-          "broadcastCount": 6,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
+          "gameId": "66170",
+          "gameName": "Warframe",
+          "viewerCount": 24883,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Warframe",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/66170_IGDB-144x192.jpg"
         },
         {
           "rank": 7,
           "gameId": "460630",
           "gameName": "Rainbow Six Siege",
-          "viewerCount": 27380,
+          "viewerCount": 22272,
           "broadcastCount": 1,
           "categoryUrl": "https://www.twitch.tv/directory/game/Rainbow%20Six%20Siege",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/460630-144x192.jpg"
         },
         {
           "rank": 8,
-          "gameId": "1753787976",
-          "gameName": "ROB RUN",
-          "viewerCount": 26942,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 9,
           "gameId": "21779",
           "gameName": "League of Legends",
-          "viewerCount": 23320,
-          "broadcastCount": 3,
+          "viewerCount": 20102,
+          "broadcastCount": 5,
           "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
         },
         {
+          "rank": 9,
+          "gameId": "263490",
+          "gameName": "Rust",
+          "viewerCount": 15115,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Rust",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/263490_IGDB-144x192.jpg"
+        },
+        {
           "rank": 10,
-          "gameId": "513143",
-          "gameName": "Teamfight Tactics",
-          "viewerCount": 15612,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Teamfight%20Tactics",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/513143-144x192.jpg"
+          "gameId": "491931",
+          "gameName": "Escape from Tarkov",
+          "viewerCount": 12066,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Escape%20from%20Tarkov",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
