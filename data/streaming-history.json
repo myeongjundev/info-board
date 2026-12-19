@@ -16131,102 +16131,6 @@
     },
     {
       "platformId": "twitch",
-      "fetchedAt": "2026-10-25T23:30:45.882Z",
-      "rankings": [
-        {
-          "rank": 1,
-          "gameId": "27471",
-          "gameName": "Minecraft",
-          "viewerCount": 76690,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 2,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 75545,
-          "broadcastCount": 8,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
-        },
-        {
-          "rank": 3,
-          "gameId": "32982",
-          "gameName": "Grand Theft Auto V",
-          "viewerCount": 63187,
-          "broadcastCount": 10,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20V",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 4,
-          "gameId": "1069936801",
-          "gameName": "Nintendo Switch Sports Resort",
-          "viewerCount": 37868,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Nintendo%20Switch%20Sports%20Resort",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1069936801_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 5,
-          "gameId": "460630",
-          "gameName": "Rainbow Six Siege",
-          "viewerCount": 32080,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Rainbow%20Six%20Siege",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/460630-144x192.jpg"
-        },
-        {
-          "rank": 6,
-          "gameId": "513143",
-          "gameName": "Teamfight Tactics",
-          "viewerCount": 17068,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Teamfight%20Tactics",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/513143-144x192.jpg"
-        },
-        {
-          "rank": 7,
-          "gameId": "1478650472",
-          "gameName": "Call of Duty: Modern Warfare 4",
-          "viewerCount": 14930,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Call%20of%20Duty%3A%20Modern%20Warfare%204",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1478650472_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 8,
-          "gameId": "491962037",
-          "gameName": "Big Ambitions",
-          "viewerCount": 14495,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Big%20Ambitions",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491962037_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 9,
-          "gameId": "749364179",
-          "gameName": "Rogue Blight",
-          "viewerCount": 13914,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Rogue%20Blight",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/749364179_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 10,
-          "gameId": "65632",
-          "gameName": "DayZ",
-          "viewerCount": 13877,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/DayZ",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/65632_IGDB-144x192.jpg"
-        }
-      ]
-    },
-    {
-      "platformId": "twitch",
       "fetchedAt": "2026-10-26T01:38:32.317Z",
       "rankings": [
         {
@@ -32200,6 +32104,102 @@
           "broadcastCount": 1,
           "categoryUrl": "https://www.twitch.tv/directory/game/Toy%20Story%203%3A%20Complete%20Edition",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1120158501_IGDB-144x192.jpg"
+        }
+      ]
+    },
+    {
+      "platformId": "twitch",
+      "fetchedAt": "2026-12-19T18:49:40.390Z",
+      "rankings": [
+        {
+          "rank": 1,
+          "gameId": "1867279146",
+          "gameName": "Grand Theft Auto VI",
+          "viewerCount": 52801,
+          "broadcastCount": 5,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20VI",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 2,
+          "gameId": "1702520304",
+          "gameName": "Path of Exile 2",
+          "viewerCount": 36160,
+          "broadcastCount": 6,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 3,
+          "gameId": "1753787976",
+          "gameName": "ROB RUN",
+          "viewerCount": 35497,
+          "broadcastCount": 5,
+          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 4,
+          "gameId": "32982",
+          "gameName": "Grand Theft Auto V",
+          "viewerCount": 28309,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20V",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "875296722",
+          "gameName": "The Serena Villa Files",
+          "viewerCount": 27155,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/The%20Serena%20Villa%20Files",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/875296722-144x192.jpg"
+        },
+        {
+          "rank": 6,
+          "gameId": "18122",
+          "gameName": "World of Warcraft",
+          "viewerCount": 26987,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
+        },
+        {
+          "rank": 7,
+          "gameId": "27546",
+          "gameName": "World of Tanks",
+          "viewerCount": 17195,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Tanks",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 8,
+          "gameId": "1264310518",
+          "gameName": "Marvel Rivals",
+          "viewerCount": 14562,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Marvel%20Rivals",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1264310518_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 9,
+          "gameId": "1282866981",
+          "gameName": "Delta Force",
+          "viewerCount": 14244,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Delta%20Force",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1282866981_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 10,
+          "gameId": "21779",
+          "gameName": "League of Legends",
+          "viewerCount": 13886,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
         }
       ]
     }
