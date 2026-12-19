@@ -16131,102 +16131,6 @@
     },
     {
       "platformId": "twitch",
-      "fetchedAt": "2026-10-25T17:49:56.547Z",
-      "rankings": [
-        {
-          "rank": 1,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 598905,
-          "broadcastCount": 19,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
-        },
-        {
-          "rank": 2,
-          "gameId": "27471",
-          "gameName": "Minecraft",
-          "viewerCount": 137333,
-          "broadcastCount": 9,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 3,
-          "gameId": "33214",
-          "gameName": "Fortnite",
-          "viewerCount": 65631,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
-        },
-        {
-          "rank": 4,
-          "gameId": "123184772",
-          "gameName": "EA Sports FC 27",
-          "viewerCount": 28452,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/EA%20Sports%20FC%2027",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/123184772_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 5,
-          "gameId": "18122",
-          "gameName": "World of Warcraft",
-          "viewerCount": 20542,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
-        },
-        {
-          "rank": 6,
-          "gameId": "258824392",
-          "gameName": "Flipping is Hard",
-          "viewerCount": 18021,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Flipping%20is%20Hard",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/258824392_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 7,
-          "gameId": "464339927",
-          "gameName": "ARC Raiders",
-          "viewerCount": 17575,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ARC%20Raiders",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/464339927-144x192.jpg"
-        },
-        {
-          "rank": 8,
-          "gameId": "1039460322",
-          "gameName": "Bruisers 2D Boxing",
-          "viewerCount": 14214,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Bruisers%202D%20Boxing",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1039460322_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 9,
-          "gameId": "515025",
-          "gameName": "Overwatch",
-          "viewerCount": 14156,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Overwatch",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/515025-144x192.jpg"
-        },
-        {
-          "rank": 10,
-          "gameId": "66366",
-          "gameName": "War Thunder",
-          "viewerCount": 10569,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/War%20Thunder",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/66366_IGDB-144x192.jpg"
-        }
-      ]
-    },
-    {
-      "platformId": "twitch",
       "fetchedAt": "2026-10-25T21:11:55.308Z",
       "rankings": [
         {
@@ -32200,6 +32104,102 @@
           "broadcastCount": 1,
           "categoryUrl": "https://www.twitch.tv/directory/game/Krillion",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1070658725_IGDB-144x192.jpg"
+        }
+      ]
+    },
+    {
+      "platformId": "twitch",
+      "fetchedAt": "2026-12-19T08:34:30.965Z",
+      "rankings": [
+        {
+          "rank": 1,
+          "gameId": "1702520304",
+          "gameName": "Path of Exile 2",
+          "viewerCount": 29464,
+          "broadcastCount": 11,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 2,
+          "gameId": "52261088",
+          "gameName": "Attack on Titan 3",
+          "viewerCount": 22626,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Attack%20on%20Titan%203",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/52261088_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 3,
+          "gameId": "18122",
+          "gameName": "World of Warcraft",
+          "viewerCount": 19322,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
+        },
+        {
+          "rank": 4,
+          "gameId": "516575",
+          "gameName": "VALORANT",
+          "viewerCount": 16521,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/VALORANT",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "1753787976",
+          "gameName": "ROB RUN",
+          "viewerCount": 15648,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 6,
+          "gameId": "490100",
+          "gameName": "Lost Ark",
+          "viewerCount": 11214,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Lost%20Ark",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/490100-144x192.jpg"
+        },
+        {
+          "rank": 7,
+          "gameId": "511399",
+          "gameName": "Super Mario Maker 2",
+          "viewerCount": 10139,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Super%20Mario%20Maker%202",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/511399_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 8,
+          "gameId": "1264310518",
+          "gameName": "Marvel Rivals",
+          "viewerCount": 9879,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Marvel%20Rivals",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1264310518_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 9,
+          "gameId": "513143",
+          "gameName": "Teamfight Tactics",
+          "viewerCount": 8074,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Teamfight%20Tactics",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/513143-144x192.jpg"
+        },
+        {
+          "rank": 10,
+          "gameId": "1867279146",
+          "gameName": "Grand Theft Auto VI",
+          "viewerCount": 7231,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20VI",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-144x192.jpg"
         }
       ]
     }
