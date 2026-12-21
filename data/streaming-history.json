@@ -16131,102 +16131,6 @@
     },
     {
       "platformId": "twitch",
-      "fetchedAt": "2026-10-27T18:55:42.857Z",
-      "rankings": [
-        {
-          "rank": 1,
-          "gameId": "33214",
-          "gameName": "Fortnite",
-          "viewerCount": 141267,
-          "broadcastCount": 15,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
-        },
-        {
-          "rank": 2,
-          "gameId": "27471",
-          "gameName": "Minecraft",
-          "viewerCount": 110814,
-          "broadcastCount": 7,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 3,
-          "gameId": "18122",
-          "gameName": "World of Warcraft",
-          "viewerCount": 77165,
-          "broadcastCount": 9,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
-        },
-        {
-          "rank": 4,
-          "gameId": "516575",
-          "gameName": "VALORANT",
-          "viewerCount": 71434,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/VALORANT",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
-        },
-        {
-          "rank": 5,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 58800,
-          "broadcastCount": 7,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
-        },
-        {
-          "rank": 6,
-          "gameId": "195574289",
-          "gameName": "Moon Sweepers",
-          "viewerCount": 17047,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Moon%20Sweepers",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/195574289_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 7,
-          "gameId": "15631",
-          "gameName": "Grand Theft Auto: Vice City",
-          "viewerCount": 15607,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%3A%20Vice%20City",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/15631_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 8,
-          "gameId": "494141",
-          "gameName": "Monster Hunter Generations Ultimate",
-          "viewerCount": 12173,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Monster%20Hunter%20Generations%20Ultimate",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/494141_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 9,
-          "gameId": "830431575",
-          "gameName": "Punch Upon a Time",
-          "viewerCount": 10705,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Punch%20Upon%20a%20Time",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/830431575_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 10,
-          "gameId": "464339927",
-          "gameName": "ARC Raiders",
-          "viewerCount": 9475,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ARC%20Raiders",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/464339927-144x192.jpg"
-        }
-      ]
-    },
-    {
-      "platformId": "twitch",
       "fetchedAt": "2026-10-27T23:06:57.725Z",
       "rankings": [
         {
@@ -32200,6 +32104,102 @@
           "broadcastCount": 3,
           "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20VI",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-144x192.jpg"
+        }
+      ]
+    },
+    {
+      "platformId": "twitch",
+      "fetchedAt": "2026-12-21T09:39:20.119Z",
+      "rankings": [
+        {
+          "rank": 1,
+          "gameId": "1702520304",
+          "gameName": "Path of Exile 2",
+          "viewerCount": 23489,
+          "broadcastCount": 10,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 2,
+          "gameId": "509538",
+          "gameName": "Animal Crossing: New Horizons",
+          "viewerCount": 9692,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Animal%20Crossing%3A%20New%20Horizons",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/509538_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 3,
+          "gameId": "210472759",
+          "gameName": "Shift at Midnight",
+          "viewerCount": 9290,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Shift%20at%20Midnight",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/210472759_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 4,
+          "gameId": "18122",
+          "gameName": "World of Warcraft",
+          "viewerCount": 9212,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "19619",
+          "gameName": "Tibia",
+          "viewerCount": 7870,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 6,
+          "gameId": "513143",
+          "gameName": "Teamfight Tactics",
+          "viewerCount": 7791,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Teamfight%20Tactics",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/513143-144x192.jpg"
+        },
+        {
+          "rank": 7,
+          "gameId": "55453844",
+          "gameName": "Street Fighter 6",
+          "viewerCount": 6885,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Street%20Fighter%206",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/55453844_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 8,
+          "gameId": "504461",
+          "gameName": "Super Smash Bros. Ultimate",
+          "viewerCount": 5345,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Super%20Smash%20Bros.%20Ultimate",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/504461_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 9,
+          "gameId": "1046135592",
+          "gameName": "Playrooms",
+          "viewerCount": 4792,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Playrooms",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1046135592_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 10,
+          "gameId": "1085589413",
+          "gameName": "Quadrillion Carrots",
+          "viewerCount": 4762,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Quadrillion%20Carrots",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1085589413_IGDB-144x192.jpg"
         }
       ]
     }
