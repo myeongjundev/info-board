@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-21T19:55:42.100Z",
+      "fetchedAt": "2026-12-22T02:22:30.950Z",
       "rankings": [
         {
           "rank": 1,
-          "gameId": "27471",
-          "gameName": "Minecraft",
-          "viewerCount": 38348,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
+          "gameId": "960290413",
+          "gameName": "Sand: Raiders Of Sophie",
+          "viewerCount": 41694,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Sand%3A%20Raiders%20Of%20Sophie",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/960290413_IGDB-144x192.jpg"
         },
         {
           "rank": 2,
+          "gameId": "33214",
+          "gameName": "Fortnite",
+          "viewerCount": 38098,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
+        },
+        {
+          "rank": 3,
+          "gameId": "1702520304",
+          "gameName": "Path of Exile 2",
+          "viewerCount": 31074,
+          "broadcastCount": 6,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 4,
+          "gameId": "1753787976",
+          "gameName": "ROB RUN",
+          "viewerCount": 28338,
+          "broadcastCount": 5,
+          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "1867279146",
+          "gameName": "Grand Theft Auto VI",
+          "viewerCount": 21905,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20VI",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 6,
           "gameId": "21779",
           "gameName": "League of Legends",
-          "viewerCount": 37511,
+          "viewerCount": 18999,
           "broadcastCount": 5,
           "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
         },
         {
-          "rank": 3,
-          "gameId": "33214",
-          "gameName": "Fortnite",
-          "viewerCount": 36058,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
-        },
-        {
-          "rank": 4,
-          "gameId": "27546",
-          "gameName": "World of Tanks",
-          "viewerCount": 33185,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Tanks",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 5,
+          "rank": 7,
           "gameId": "18122",
           "gameName": "World of Warcraft",
-          "viewerCount": 28779,
-          "broadcastCount": 3,
+          "viewerCount": 12996,
+          "broadcastCount": 2,
           "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
         },
         {
-          "rank": 6,
-          "gameId": "326968126",
-          "gameName": "Airport Security Sucks!",
-          "viewerCount": 26646,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Airport%20Security%20Sucks!",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/326968126_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 7,
-          "gameId": "1753787976",
-          "gameName": "ROB RUN",
-          "viewerCount": 25178,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
-        },
-        {
           "rank": 8,
-          "gameId": "123184772",
-          "gameName": "EA Sports FC 27",
-          "viewerCount": 20001,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/EA%20Sports%20FC%2027",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/123184772_IGDB-144x192.jpg"
+          "gameId": "19619",
+          "gameName": "Tibia",
+          "viewerCount": 8824,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
         },
         {
           "rank": 9,
-          "gameId": "1702520304",
-          "gameName": "Path of Exile 2",
-          "viewerCount": 19839,
+          "gameId": "27546",
+          "gameName": "World of Tanks",
+          "viewerCount": 6939,
           "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Tanks",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "30921",
-          "gameName": "Rocket League",
-          "viewerCount": 16178,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Rocket%20League",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/30921-144x192.jpg"
+          "gameId": "516575",
+          "gameName": "VALORANT",
+          "viewerCount": 6840,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/VALORANT",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
