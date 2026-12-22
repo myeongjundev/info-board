@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-22T09:30:02.081Z",
+      "fetchedAt": "2026-12-22T17:11:45.154Z",
       "rankings": [
         {
           "rank": 1,
-          "gameId": "24193",
-          "gameName": "Left 4 Dead 2",
-          "viewerCount": 25687,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Left%204%20Dead%202",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/24193_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 2,
           "gameId": "1702520304",
           "gameName": "Path of Exile 2",
-          "viewerCount": 18135,
-          "broadcastCount": 8,
+          "viewerCount": 30447,
+          "broadcastCount": 6,
           "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
         },
         {
+          "rank": 2,
+          "gameId": "27471",
+          "gameName": "Minecraft",
+          "viewerCount": 25394,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
+        },
+        {
           "rank": 3,
-          "gameId": "1753787976",
-          "gameName": "ROB RUN",
-          "viewerCount": 15263,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 4,
-          "gameId": "18122",
-          "gameName": "World of Warcraft",
-          "viewerCount": 13764,
-          "broadcastCount": 6,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
-        },
-        {
-          "rank": 5,
-          "gameId": "27546",
-          "gameName": "World of Tanks",
-          "viewerCount": 9566,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Tanks",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 6,
-          "gameId": "19619",
-          "gameName": "Tibia",
-          "viewerCount": 7881,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 7,
           "gameId": "21779",
           "gameName": "League of Legends",
-          "viewerCount": 6416,
+          "viewerCount": 25213,
           "broadcastCount": 3,
           "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
         },
         {
-          "rank": 8,
-          "gameId": "32982",
-          "gameName": "Grand Theft Auto V",
-          "viewerCount": 6031,
+          "rank": 4,
+          "gameId": "27546",
+          "gameName": "World of Tanks",
+          "viewerCount": 22546,
+          "broadcastCount": 5,
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Tanks",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "1867279146",
+          "gameName": "Grand Theft Auto VI",
+          "viewerCount": 15129,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20VI",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 6,
+          "gameId": "494184",
+          "gameName": "Mobile Legends: Bang Bang",
+          "viewerCount": 15077,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Mobile%20Legends%3A%20Bang%20Bang",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/494184_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 7,
+          "gameId": "33214",
+          "gameName": "Fortnite",
+          "viewerCount": 14455,
           "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20V",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
+        },
+        {
+          "rank": 8,
+          "gameId": "29975",
+          "gameName": "Danganronpa: Trigger Happy Havoc",
+          "viewerCount": 12903,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Danganronpa%3A%20Trigger%20Happy%20Havoc",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/29975_IGDB-144x192.jpg"
         },
         {
           "rank": 9,
-          "gameId": "2030977008",
-          "gameName": "Avatar Legends: The Fighting Game",
-          "viewerCount": 5977,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Avatar%20Legends%3A%20The%20Fighting%20Game",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2030977008_IGDB-144x192.jpg"
+          "gameId": "1753787976",
+          "gameName": "ROB RUN",
+          "viewerCount": 12542,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "209738946",
-          "gameName": "Wuthering Waves",
-          "viewerCount": 4234,
+          "gameId": "18122",
+          "gameName": "World of Warcraft",
+          "viewerCount": 11145,
           "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Wuthering%20Waves",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/209738946_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
