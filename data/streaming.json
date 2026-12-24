@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-23T23:28:43.356Z",
+      "fetchedAt": "2026-12-24T03:40:41.001Z",
       "rankings": [
         {
           "rank": 1,
-          "gameId": "18122",
-          "gameName": "World of Warcraft",
-          "viewerCount": 39832,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
+          "gameId": "1760371307",
+          "gameName": "VEIN",
+          "viewerCount": 48043,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/VEIN",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1760371307_IGDB-144x192.jpg"
         },
         {
           "rank": 2,
-          "gameId": "1702520304",
-          "gameName": "Path of Exile 2",
-          "viewerCount": 36692,
-          "broadcastCount": 7,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 3,
           "gameId": "460630",
           "gameName": "Rainbow Six Siege",
-          "viewerCount": 30863,
-          "broadcastCount": 1,
+          "viewerCount": 47202,
+          "broadcastCount": 4,
           "categoryUrl": "https://www.twitch.tv/directory/game/Rainbow%20Six%20Siege",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/460630-144x192.jpg"
         },
         {
+          "rank": 3,
+          "gameId": "18122",
+          "gameName": "World of Warcraft",
+          "viewerCount": 30385,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
+        },
+        {
           "rank": 4,
+          "gameId": "1702520304",
+          "gameName": "Path of Exile 2",
+          "viewerCount": 28546,
+          "broadcastCount": 8,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "2132205352",
+          "gameName": "Deadlock",
+          "viewerCount": 14319,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Deadlock",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2132205352_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 6,
           "gameId": "21779",
           "gameName": "League of Legends",
-          "viewerCount": 25322,
+          "viewerCount": 14179,
           "broadcastCount": 5,
           "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
         },
         {
-          "rank": 5,
-          "gameId": "1548136784",
-          "gameName": "WE'RE ALL IN!",
-          "viewerCount": 20041,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/WE'RE%20ALL%20IN!",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1548136784_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 6,
-          "gameId": "27546",
-          "gameName": "World of Tanks",
-          "viewerCount": 18652,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Tanks",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-144x192.jpg"
-        },
-        {
           "rank": 7,
-          "gameId": "1354355809",
-          "gameName": "Split Fiction",
-          "viewerCount": 18549,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Split%20Fiction",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1354355809_IGDB-144x192.jpg"
+          "gameId": "33214",
+          "gameName": "Fortnite",
+          "viewerCount": 9388,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
         },
         {
           "rank": 8,
-          "gameId": "491487",
-          "gameName": "Dead by Daylight",
-          "viewerCount": 14940,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Dead%20by%20Daylight",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491487-144x192.jpg"
+          "gameId": "513143",
+          "gameName": "Teamfight Tactics",
+          "viewerCount": 8796,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Teamfight%20Tactics",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/513143-144x192.jpg"
         },
         {
           "rank": 9,
-          "gameId": "27471",
-          "gameName": "Minecraft",
-          "viewerCount": 13839,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
+          "gameId": "2070421261",
+          "gameName": "It Takes Two",
+          "viewerCount": 8161,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/It%20Takes%20Two",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2070421261_IGDB-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "490948",
-          "gameName": "The Isle",
-          "viewerCount": 12029,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/The%20Isle",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/490948_IGDB-144x192.jpg"
+          "gameId": "32982",
+          "gameName": "Grand Theft Auto V",
+          "viewerCount": 7413,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20V",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
