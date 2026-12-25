@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-24T23:44:53.451Z",
+      "fetchedAt": "2026-12-25T06:54:29.739Z",
       "rankings": [
         {
           "rank": 1,
+          "gameId": "14333696",
+          "gameName": "Goose Goose Duck",
+          "viewerCount": 50197,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Goose%20Goose%20Duck",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/14333696_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 2,
           "gameId": "1702520304",
           "gameName": "Path of Exile 2",
-          "viewerCount": 30076,
-          "broadcastCount": 9,
+          "viewerCount": 26702,
+          "broadcastCount": 10,
           "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
         },
         {
-          "rank": 2,
+          "rank": 3,
+          "gameId": "581486297",
+          "gameName": "Mega Man Battle Network 4: Blue Moon",
+          "viewerCount": 17738,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Mega%20Man%20Battle%20Network%204%3A%20Blue%20Moon",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/581486297_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 4,
+          "gameId": "2132205352",
+          "gameName": "Deadlock",
+          "viewerCount": 16122,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Deadlock",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2132205352_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 5,
           "gameId": "18122",
           "gameName": "World of Warcraft",
-          "viewerCount": 20266,
-          "broadcastCount": 4,
+          "viewerCount": 10384,
+          "broadcastCount": 2,
           "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
         },
         {
-          "rank": 3,
-          "gameId": "490948",
-          "gameName": "The Isle",
-          "viewerCount": 12820,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/The%20Isle",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/490948_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 4,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 11749,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
-        },
-        {
-          "rank": 5,
-          "gameId": "516575",
-          "gameName": "VALORANT",
-          "viewerCount": 9547,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/VALORANT",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
-        },
-        {
           "rank": 6,
-          "gameId": "1867279146",
-          "gameName": "Grand Theft Auto VI",
-          "viewerCount": 8791,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20VI",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-144x192.jpg"
+          "gameId": "513143",
+          "gameName": "Teamfight Tactics",
+          "viewerCount": 9709,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Teamfight%20Tactics",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/513143-144x192.jpg"
         },
         {
           "rank": 7,
-          "gameId": "492546",
-          "gameName": "Star Wars Battlefront II",
-          "viewerCount": 8762,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Star%20Wars%20Battlefront%20II",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/492546-144x192.jpg"
+          "gameId": "1264310518",
+          "gameName": "Marvel Rivals",
+          "viewerCount": 9285,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Marvel%20Rivals",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1264310518_IGDB-144x192.jpg"
         },
         {
           "rank": 8,
-          "gameId": "491931",
-          "gameName": "Escape from Tarkov",
-          "viewerCount": 8141,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Escape%20from%20Tarkov",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-144x192.jpg"
+          "gameId": "2074279228",
+          "gameName": "Last Bake",
+          "viewerCount": 7706,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Last%20Bake",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2074279228_IGDB-144x192.jpg"
         },
         {
           "rank": 9,
-          "gameId": "1753787976",
-          "gameName": "ROB RUN",
-          "viewerCount": 7444,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
+          "gameId": "19619",
+          "gameName": "Tibia",
+          "viewerCount": 7526,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "530421086",
-          "gameName": "Greedy Greedy Gnomes",
-          "viewerCount": 6601,
+          "gameId": "593509582",
+          "gameName": "Mario's Balls",
+          "viewerCount": 7322,
           "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Greedy%20Greedy%20Gnomes",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/530421086_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Mario's%20Balls",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/593509582-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
