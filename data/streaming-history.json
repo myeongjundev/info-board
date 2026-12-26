@@ -16131,102 +16131,6 @@
     },
     {
       "platformId": "twitch",
-      "fetchedAt": "2026-11-01T14:28:45.984Z",
-      "rankings": [
-        {
-          "rank": 1,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 62140,
-          "broadcastCount": 14,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
-        },
-        {
-          "rank": 2,
-          "gameId": "27471",
-          "gameName": "Minecraft",
-          "viewerCount": 31965,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 3,
-          "gameId": "32982",
-          "gameName": "Grand Theft Auto V",
-          "viewerCount": 25319,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20V",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 4,
-          "gameId": "494141",
-          "gameName": "Monster Hunter Generations Ultimate",
-          "viewerCount": 19975,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Monster%20Hunter%20Generations%20Ultimate",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/494141_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 5,
-          "gameId": "771448419",
-          "gameName": "AION 2",
-          "viewerCount": 15943,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/AION%202",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/771448419_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 6,
-          "gameId": "516575",
-          "gameName": "VALORANT",
-          "viewerCount": 13155,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/VALORANT",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
-        },
-        {
-          "rank": 7,
-          "gameId": "306019403",
-          "gameName": "Phantom Blade Zero",
-          "viewerCount": 11527,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Phantom%20Blade%20Zero",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/306019403_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 8,
-          "gameId": "515025",
-          "gameName": "Overwatch",
-          "viewerCount": 11300,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Overwatch",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/515025-144x192.jpg"
-        },
-        {
-          "rank": 9,
-          "gameId": "366412048",
-          "gameName": "Probably Stolen",
-          "viewerCount": 10467,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Probably%20Stolen",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/366412048_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 10,
-          "gameId": "33214",
-          "gameName": "Fortnite",
-          "viewerCount": 10458,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
-        }
-      ]
-    },
-    {
-      "platformId": "twitch",
       "fetchedAt": "2026-11-01T19:09:43.580Z",
       "rankings": [
         {
@@ -32200,6 +32104,102 @@
           "broadcastCount": 1,
           "categoryUrl": "https://www.twitch.tv/directory/game/Mario%20Kart%3A%20Double%20Dash!!",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/17189_IGDB-144x192.jpg"
+        }
+      ]
+    },
+    {
+      "platformId": "twitch",
+      "fetchedAt": "2026-12-26T23:58:58.800Z",
+      "rankings": [
+        {
+          "rank": 1,
+          "gameId": "491931",
+          "gameName": "Escape from Tarkov",
+          "viewerCount": 106826,
+          "broadcastCount": 10,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Escape%20from%20Tarkov",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 2,
+          "gameId": "1753787976",
+          "gameName": "ROB RUN",
+          "viewerCount": 24535,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 3,
+          "gameId": "1702520304",
+          "gameName": "Path of Exile 2",
+          "viewerCount": 23147,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 4,
+          "gameId": "21779",
+          "gameName": "League of Legends",
+          "viewerCount": 22738,
+          "broadcastCount": 5,
+          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "14883",
+          "gameName": "DemiKids: Dark Version",
+          "viewerCount": 20442,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/DemiKids%3A%20Dark%20Version",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/14883_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 6,
+          "gameId": "33214",
+          "gameName": "Fortnite",
+          "viewerCount": 15197,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
+        },
+        {
+          "rank": 7,
+          "gameId": "19619",
+          "gameName": "Tibia",
+          "viewerCount": 10643,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 8,
+          "gameId": "21934",
+          "gameName": "Star Wars: The Old Republic",
+          "viewerCount": 10484,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Star%20Wars%3A%20The%20Old%20Republic",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21934_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 9,
+          "gameId": "516575",
+          "gameName": "VALORANT",
+          "viewerCount": 9991,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/VALORANT",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/516575-144x192.jpg"
+        },
+        {
+          "rank": 10,
+          "gameId": "27471",
+          "gameName": "Minecraft",
+          "viewerCount": 9853,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
         }
       ]
     }
