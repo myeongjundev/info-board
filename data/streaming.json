@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-26T01:42:22.834Z",
+      "fetchedAt": "2026-12-26T08:59:58.450Z",
       "rankings": [
         {
           "rank": 1,
+          "gameId": "8570120",
+          "gameName": "Metroid Prime Remastered",
+          "viewerCount": 31767,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Metroid%20Prime%20Remastered",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/8570120_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 2,
           "gameId": "1702520304",
           "gameName": "Path of Exile 2",
-          "viewerCount": 29411,
-          "broadcastCount": 9,
+          "viewerCount": 17591,
+          "broadcastCount": 6,
           "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
         },
         {
-          "rank": 2,
-          "gameId": "518884",
-          "gameName": "Bomb Rush Cyberfunk",
-          "viewerCount": 25501,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Bomb%20Rush%20Cyberfunk",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/518884_IGDB-144x192.jpg"
-        },
-        {
           "rank": 3,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 22651,
-          "broadcastCount": 6,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
+          "gameId": "513143",
+          "gameName": "Teamfight Tactics",
+          "viewerCount": 17398,
+          "broadcastCount": 5,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Teamfight%20Tactics",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/513143-144x192.jpg"
         },
         {
           "rank": 4,
-          "gameId": "33214",
-          "gameName": "Fortnite",
-          "viewerCount": 15770,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
+          "gameId": "2132205352",
+          "gameName": "Deadlock",
+          "viewerCount": 11074,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Deadlock",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2132205352_IGDB-144x192.jpg"
         },
         {
           "rank": 5,
-          "gameId": "18122",
-          "gameName": "World of Warcraft",
-          "viewerCount": 13867,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
+          "gameId": "1630982727",
+          "gameName": "Where Winds Meet",
+          "viewerCount": 9591,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Where%20Winds%20Meet",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1630982727_IGDB-144x192.jpg"
         },
         {
           "rank": 6,
+          "gameId": "14333696",
+          "gameName": "Goose Goose Duck",
+          "viewerCount": 9357,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Goose%20Goose%20Duck",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/14333696_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 7,
           "gameId": "19619",
           "gameName": "Tibia",
-          "viewerCount": 13551,
+          "viewerCount": 9189,
           "broadcastCount": 3,
           "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
         },
         {
-          "rank": 7,
-          "gameId": "511399",
-          "gameName": "Super Mario Maker 2",
-          "viewerCount": 13499,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Super%20Mario%20Maker%202",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/511399_IGDB-144x192.jpg"
-        },
-        {
           "rank": 8,
-          "gameId": "512953",
-          "gameName": "ELDEN RING",
-          "viewerCount": 10412,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ELDEN%20RING",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/512953_IGDB-144x192.jpg"
+          "gameId": "18122",
+          "gameName": "World of Warcraft",
+          "viewerCount": 7934,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
         },
         {
           "rank": 9,
-          "gameId": "30921",
-          "gameName": "Rocket League",
-          "viewerCount": 9778,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Rocket%20League",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/30921-144x192.jpg"
+          "gameId": "23020",
+          "gameName": "ROBLOX",
+          "viewerCount": 4565,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/ROBLOX",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/23020_IGDB-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "1753787976",
-          "gameName": "ROB RUN",
-          "viewerCount": 9362,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
+          "gameId": "461221",
+          "gameName": "MARVEL Contest of Champions",
+          "viewerCount": 4482,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/MARVEL%20Contest%20of%20Champions",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/461221_IGDB-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
