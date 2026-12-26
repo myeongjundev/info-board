@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-26T15:52:31.344Z",
+      "fetchedAt": "2026-12-26T20:23:34.268Z",
       "rankings": [
         {
           "rank": 1,
           "gameId": "491931",
           "gameName": "Escape from Tarkov",
-          "viewerCount": 77661,
-          "broadcastCount": 10,
+          "viewerCount": 123300,
+          "broadcastCount": 12,
           "categoryUrl": "https://www.twitch.tv/directory/game/Escape%20from%20Tarkov",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-144x192.jpg"
         },
         {
           "rank": 2,
-          "gameId": "32982",
-          "gameName": "Grand Theft Auto V",
-          "viewerCount": 69314,
-          "broadcastCount": 10,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20V",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 3,
           "gameId": "1702520304",
           "gameName": "Path of Exile 2",
-          "viewerCount": 29996,
+          "viewerCount": 32042,
           "broadcastCount": 6,
           "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
         },
         {
+          "rank": 3,
+          "gameId": "1753787976",
+          "gameName": "ROB RUN",
+          "viewerCount": 27769,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
+        },
+        {
           "rank": 4,
           "gameId": "21779",
           "gameName": "League of Legends",
-          "viewerCount": 28467,
+          "viewerCount": 24039,
           "broadcastCount": 5,
           "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
         },
         {
           "rank": 5,
-          "gameId": "2090279789",
-          "gameName": "FINAL FANTASY XVI",
-          "viewerCount": 27977,
+          "gameId": "1353666502",
+          "gameName": "Too Hot to Be True",
+          "viewerCount": 23096,
           "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/FINAL%20FANTASY%20XVI",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2090279789_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Too%20Hot%20to%20Be%20True",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1353666502_IGDB-144x192.jpg"
         },
         {
           "rank": 6,
-          "gameId": "511399",
-          "gameName": "Super Mario Maker 2",
-          "viewerCount": 14953,
+          "gameId": "726936393",
+          "gameName": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+          "viewerCount": 15709,
           "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Super%20Mario%20Maker%202",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/511399_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/FINAL%20FANTASY%20TACTICS%20-%20The%20Ivalice%20Chronicles",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/726936393_IGDB-144x192.jpg"
         },
         {
           "rank": 7,
-          "gameId": "673640463",
-          "gameName": "WarioWare, Inc.: Mega Party Games!",
-          "viewerCount": 10581,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/WarioWare%2C%20Inc.%3A%20Mega%20Party%20Games!",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/673640463_IGDB-144x192.jpg"
+          "gameId": "18122",
+          "gameName": "World of Warcraft",
+          "viewerCount": 14192,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
         },
         {
           "rank": 8,
-          "gameId": "27546",
-          "gameName": "World of Tanks",
-          "viewerCount": 9343,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Tanks",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-144x192.jpg"
+          "gameId": "27471",
+          "gameName": "Minecraft",
+          "viewerCount": 10371,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
         },
         {
           "rank": 9,
-          "gameId": "19976",
-          "gameName": "MapleStory",
-          "viewerCount": 9152,
+          "gameId": "1248386972",
+          "gameName": "Dub Night Live",
+          "viewerCount": 9922,
           "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/MapleStory",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19976_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Dub%20Night%20Live",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1248386972_IGDB-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "18122",
-          "gameName": "World of Warcraft",
-          "viewerCount": 8815,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
+          "gameId": "17189",
+          "gameName": "Mario Kart: Double Dash!!",
+          "viewerCount": 9404,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Mario%20Kart%3A%20Double%20Dash!!",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/17189_IGDB-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
