@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-27T13:55:10.336Z",
+      "fetchedAt": "2026-12-27T19:06:24.984Z",
       "rankings": [
         {
           "rank": 1,
-          "gameId": "32982",
-          "gameName": "Grand Theft Auto V",
-          "viewerCount": 65939,
-          "broadcastCount": 9,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20V",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 2,
           "gameId": "491931",
           "gameName": "Escape from Tarkov",
-          "viewerCount": 52570,
-          "broadcastCount": 7,
+          "viewerCount": 124204,
+          "broadcastCount": 12,
           "categoryUrl": "https://www.twitch.tv/directory/game/Escape%20from%20Tarkov",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-144x192.jpg"
         },
         {
-          "rank": 3,
-          "gameId": "1136",
-          "gameName": "Kirby: Squeak Squad",
-          "viewerCount": 37651,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Kirby%3A%20Squeak%20Squad",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1136_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 4,
-          "gameId": "1099705332",
-          "gameName": "Tomodachi Life: Living the Dream",
-          "viewerCount": 29825,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Tomodachi%20Life%3A%20Living%20the%20Dream",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1099705332_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 5,
+          "rank": 2,
           "gameId": "1702520304",
           "gameName": "Path of Exile 2",
-          "viewerCount": 20720,
+          "viewerCount": 30010,
           "broadcastCount": 4,
           "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
         },
         {
-          "rank": 6,
+          "rank": 3,
+          "gameId": "27471",
+          "gameName": "Minecraft",
+          "viewerCount": 28921,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 4,
           "gameId": "21779",
           "gameName": "League of Legends",
-          "viewerCount": 18540,
-          "broadcastCount": 2,
+          "viewerCount": 25520,
+          "broadcastCount": 4,
           "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
         },
         {
-          "rank": 7,
-          "gameId": "486494023",
-          "gameName": "SCRAPSCRAP",
-          "viewerCount": 12286,
+          "rank": 5,
+          "gameId": "18122",
+          "gameName": "World of Warcraft",
+          "viewerCount": 21709,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
+        },
+        {
+          "rank": 6,
+          "gameId": "299613733",
+          "gameName": "Momodora: Moonlit Farewell",
+          "viewerCount": 21229,
           "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/SCRAPSCRAP",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/486494023_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Momodora%3A%20Moonlit%20Farewell",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/299613733_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 7,
+          "gameId": "1450542619",
+          "gameName": "Don't Fret",
+          "viewerCount": 18532,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Don't%20Fret",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1450542619_IGDB-144x192.jpg"
         },
         {
           "rank": 8,
-          "gameId": "513143",
-          "gameName": "Teamfight Tactics",
-          "viewerCount": 11514,
+          "gameId": "1753787976",
+          "gameName": "ROB RUN",
+          "viewerCount": 12775,
           "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Teamfight%20Tactics",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/513143-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
         },
         {
           "rank": 9,
-          "gameId": "491168",
-          "gameName": "Clash Royale",
-          "viewerCount": 10628,
+          "gameId": "460630",
+          "gameName": "Rainbow Six Siege",
+          "viewerCount": 11248,
           "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Clash%20Royale",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491168_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Rainbow%20Six%20Siege",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/460630-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "1153282184",
-          "gameName": "just volleyball",
-          "viewerCount": 10590,
+          "gameId": "123184772",
+          "gameName": "EA Sports FC 27",
+          "viewerCount": 9635,
           "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/just%20volleyball",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1153282184_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/EA%20Sports%20FC%2027",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/123184772_IGDB-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
