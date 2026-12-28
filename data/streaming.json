@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-27T23:13:29.004Z",
+      "fetchedAt": "2026-12-28T03:14:50.184Z",
       "rankings": [
         {
           "rank": 1,
           "gameId": "491931",
           "gameName": "Escape from Tarkov",
-          "viewerCount": 126571,
-          "broadcastCount": 15,
+          "viewerCount": 95323,
+          "broadcastCount": 17,
           "categoryUrl": "https://www.twitch.tv/directory/game/Escape%20from%20Tarkov",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-144x192.jpg"
         },
         {
           "rank": 2,
+          "gameId": "2086806174",
+          "gameName": "Kirby Air Riders",
+          "viewerCount": 30351,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Kirby%20Air%20Riders",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2086806174_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 3,
           "gameId": "1753787976",
           "gameName": "ROB RUN",
-          "viewerCount": 36405,
-          "broadcastCount": 6,
+          "viewerCount": 25323,
+          "broadcastCount": 4,
           "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
         },
         {
-          "rank": 3,
-          "gameId": "18122",
-          "gameName": "World of Warcraft",
-          "viewerCount": 32789,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
-        },
-        {
           "rank": 4,
-          "gameId": "1948291062",
-          "gameName": "Put Out the Sun",
-          "viewerCount": 29167,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Put%20Out%20the%20Sun",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1948291062_IGDB-144x192.jpg"
+          "gameId": "2132205352",
+          "gameName": "Deadlock",
+          "viewerCount": 19760,
+          "broadcastCount": 5,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Deadlock",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2132205352_IGDB-144x192.jpg"
         },
         {
           "rank": 5,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 26263,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
+          "gameId": "33214",
+          "gameName": "Fortnite",
+          "viewerCount": 15137,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
         },
         {
           "rank": 6,
           "gameId": "1702520304",
           "gameName": "Path of Exile 2",
-          "viewerCount": 23595,
+          "viewerCount": 14940,
           "broadcastCount": 4,
           "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
         },
         {
           "rank": 7,
-          "gameId": "6068",
-          "gameName": "Dragon Quest Monsters: Joker",
-          "viewerCount": 22219,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Dragon%20Quest%20Monsters%3A%20Joker",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/6068_IGDB-144x192.jpg"
+          "gameId": "1478650472",
+          "gameName": "Call of Duty: Modern Warfare 4",
+          "viewerCount": 13785,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Call%20of%20Duty%3A%20Modern%20Warfare%204",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1478650472_IGDB-144x192.jpg"
         },
         {
           "rank": 8,
-          "gameId": "1565249936",
-          "gameName": "RatCat",
-          "viewerCount": 12740,
+          "gameId": "687129551",
+          "gameName": "Trackmania",
+          "viewerCount": 13751,
           "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/RatCat",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1565249936_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Trackmania",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/687129551-144x192.jpg"
         },
         {
           "rank": 9,
-          "gameId": "19619",
-          "gameName": "Tibia",
-          "viewerCount": 11375,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
+          "gameId": "21779",
+          "gameName": "League of Legends",
+          "viewerCount": 11691,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "30921",
-          "gameName": "Rocket League",
-          "viewerCount": 11137,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Rocket%20League",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/30921-144x192.jpg"
+          "gameId": "18122",
+          "gameName": "World of Warcraft",
+          "viewerCount": 11151,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
