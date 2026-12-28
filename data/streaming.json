@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-28T03:14:50.184Z",
+      "fetchedAt": "2026-12-28T12:21:42.468Z",
       "rankings": [
         {
           "rank": 1,
           "gameId": "491931",
           "gameName": "Escape from Tarkov",
-          "viewerCount": 95323,
-          "broadcastCount": 17,
+          "viewerCount": 72501,
+          "broadcastCount": 13,
           "categoryUrl": "https://www.twitch.tv/directory/game/Escape%20from%20Tarkov",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-144x192.jpg"
         },
         {
           "rank": 2,
-          "gameId": "2086806174",
-          "gameName": "Kirby Air Riders",
-          "viewerCount": 30351,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Kirby%20Air%20Riders",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2086806174_IGDB-144x192.jpg"
+          "gameId": "32982",
+          "gameName": "Grand Theft Auto V",
+          "viewerCount": 56906,
+          "broadcastCount": 9,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20V",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-144x192.jpg"
         },
         {
           "rank": 3,
-          "gameId": "1753787976",
-          "gameName": "ROB RUN",
-          "viewerCount": 25323,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
+          "gameId": "21779",
+          "gameName": "League of Legends",
+          "viewerCount": 38233,
+          "broadcastCount": 8,
+          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
         },
         {
           "rank": 4,
-          "gameId": "2132205352",
-          "gameName": "Deadlock",
-          "viewerCount": 19760,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Deadlock",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2132205352_IGDB-144x192.jpg"
+          "gameId": "3757",
+          "gameName": "Star Wars: Rogue Squadron III - Rebel Strike",
+          "viewerCount": 36114,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Star%20Wars%3A%20Rogue%20Squadron%20III%20-%20Rebel%20Strike",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/3757_IGDB-144x192.jpg"
         },
         {
           "rank": 5,
-          "gameId": "33214",
-          "gameName": "Fortnite",
-          "viewerCount": 15137,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
+          "gameId": "1248386972",
+          "gameName": "Dub Night Live",
+          "viewerCount": 16562,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Dub%20Night%20Live",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1248386972_IGDB-144x192.jpg"
         },
         {
           "rank": 6,
           "gameId": "1702520304",
           "gameName": "Path of Exile 2",
-          "viewerCount": 14940,
-          "broadcastCount": 4,
+          "viewerCount": 16200,
+          "broadcastCount": 5,
           "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
         },
         {
           "rank": 7,
-          "gameId": "1478650472",
-          "gameName": "Call of Duty: Modern Warfare 4",
-          "viewerCount": 13785,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Call%20of%20Duty%3A%20Modern%20Warfare%204",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1478650472_IGDB-144x192.jpg"
+          "gameId": "52261088",
+          "gameName": "Attack on Titan 3",
+          "viewerCount": 14947,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Attack%20on%20Titan%203",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/52261088_IGDB-144x192.jpg"
         },
         {
           "rank": 8,
-          "gameId": "687129551",
-          "gameName": "Trackmania",
-          "viewerCount": 13751,
+          "gameId": "29975",
+          "gameName": "Danganronpa: Trigger Happy Havoc",
+          "viewerCount": 11212,
           "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Trackmania",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/687129551-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Danganronpa%3A%20Trigger%20Happy%20Havoc",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/29975_IGDB-144x192.jpg"
         },
         {
           "rank": 9,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 11691,
+          "gameId": "19619",
+          "gameName": "Tibia",
+          "viewerCount": 9228,
           "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "18122",
-          "gameName": "World of Warcraft",
-          "viewerCount": 11151,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
+          "gameId": "1931693784",
+          "gameName": "Pokémon Champions",
+          "viewerCount": 6999,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Pok%C3%A9mon%20Champions",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1931693784_IGDB-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
