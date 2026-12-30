@@ -109,95 +109,95 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-30T02:10:49.247Z",
+      "fetchedAt": "2026-12-30T09:50:11.415Z",
       "rankings": [
         {
           "rank": 1,
           "gameId": "491931",
           "gameName": "Escape from Tarkov",
-          "viewerCount": 132355,
-          "broadcastCount": 14,
+          "viewerCount": 69041,
+          "broadcastCount": 18,
           "categoryUrl": "https://www.twitch.tv/directory/game/Escape%20from%20Tarkov",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-144x192.jpg"
         },
         {
           "rank": 2,
-          "gameId": "22693",
-          "gameName": "Pokémon Mystery Dungeon: Explorers of Sky",
-          "viewerCount": 30164,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Pok%C3%A9mon%20Mystery%20Dungeon%3A%20Explorers%20of%20Sky",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/22693_IGDB-144x192.jpg"
+          "gameId": "32982",
+          "gameName": "Grand Theft Auto V",
+          "viewerCount": 42469,
+          "broadcastCount": 8,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20V",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/32982_IGDB-144x192.jpg"
         },
         {
           "rank": 3,
-          "gameId": "33214",
-          "gameName": "Fortnite",
-          "viewerCount": 30012,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
+          "gameId": "21779",
+          "gameName": "League of Legends",
+          "viewerCount": 36028,
+          "broadcastCount": 8,
+          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
         },
         {
           "rank": 4,
+          "gameId": "19023",
+          "gameName": "FINAL FANTASY IV",
+          "viewerCount": 32785,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/FINAL%20FANTASY%20IV",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19023_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "491487",
+          "gameName": "Dead by Daylight",
+          "viewerCount": 23212,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Dead%20by%20Daylight",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491487-144x192.jpg"
+        },
+        {
+          "rank": 6,
+          "gameId": "493997",
+          "gameName": "Super Mario Odyssey",
+          "viewerCount": 12747,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Super%20Mario%20Odyssey",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/493997_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 7,
           "gameId": "1753787976",
           "gameName": "ROB RUN",
-          "viewerCount": 19044,
-          "broadcastCount": 3,
+          "viewerCount": 11975,
+          "broadcastCount": 1,
           "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
         },
         {
-          "rank": 5,
-          "gameId": "795788384",
-          "gameName": "Trees Hate You",
-          "viewerCount": 16816,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Trees%20Hate%20You",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/795788384_IGDB-144x192.jpg"
+          "rank": 8,
+          "gameId": "513143",
+          "gameName": "Teamfight Tactics",
+          "viewerCount": 10811,
+          "broadcastCount": 3,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Teamfight%20Tactics",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/513143-144x192.jpg"
         },
         {
-          "rank": 6,
+          "rank": 9,
           "gameId": "1702520304",
           "gameName": "Path of Exile 2",
-          "viewerCount": 15580,
+          "viewerCount": 10331,
           "broadcastCount": 4,
           "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
         },
         {
-          "rank": 7,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 14067,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
-        },
-        {
-          "rank": 8,
-          "gameId": "511399",
-          "gameName": "Super Mario Maker 2",
-          "viewerCount": 13810,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Super%20Mario%20Maker%202",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/511399_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 9,
-          "gameId": "1543826677",
-          "gameName": "Eat the Earth",
-          "viewerCount": 13137,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Eat%20the%20Earth",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1543826677_IGDB-144x192.jpg"
-        },
-        {
           "rank": 10,
           "gameId": "19619",
           "gameName": "Tibia",
-          "viewerCount": 12415,
-          "broadcastCount": 3,
+          "viewerCount": 9376,
+          "broadcastCount": 4,
           "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
         }
