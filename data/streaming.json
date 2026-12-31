@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2026-12-31T07:14:52.661Z",
+      "fetchedAt": "2026-12-31T15:41:50.038Z",
       "rankings": [
         {
           "rank": 1,
           "gameId": "491931",
           "gameName": "Escape from Tarkov",
-          "viewerCount": 127208,
-          "broadcastCount": 16,
+          "viewerCount": 79701,
+          "broadcastCount": 11,
           "categoryUrl": "https://www.twitch.tv/directory/game/Escape%20from%20Tarkov",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-144x192.jpg"
         },
         {
           "rank": 2,
-          "gameId": "17960",
-          "gameName": "Ys VI: The Ark of Napishtim",
-          "viewerCount": 28248,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Ys%20VI%3A%20The%20Ark%20of%20Napishtim",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/17960_IGDB-144x192.jpg"
+          "gameId": "493057",
+          "gameName": "PUBG: BATTLEGROUNDS",
+          "viewerCount": 39586,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/PUBG%3A%20BATTLEGROUNDS",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/493057-144x192.jpg"
         },
         {
           "rank": 3,
-          "gameId": "513143",
-          "gameName": "Teamfight Tactics",
-          "viewerCount": 13456,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Teamfight%20Tactics",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/513143-144x192.jpg"
+          "gameId": "27471",
+          "gameName": "Minecraft",
+          "viewerCount": 35206,
+          "broadcastCount": 5,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Minecraft",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB-144x192.jpg"
         },
         {
           "rank": 4,
+          "gameId": "21779",
+          "gameName": "League of Legends",
+          "viewerCount": 27431,
+          "broadcastCount": 7,
+          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "354722890",
+          "gameName": "Little Shit Farm",
+          "viewerCount": 21668,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Little%20Shit%20Farm",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/354722890_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 6,
           "gameId": "1702520304",
           "gameName": "Path of Exile 2",
-          "viewerCount": 11596,
-          "broadcastCount": 5,
+          "viewerCount": 18147,
+          "broadcastCount": 2,
           "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
         },
         {
-          "rank": 5,
-          "gameId": "18122",
-          "gameName": "World of Warcraft",
-          "viewerCount": 10595,
+          "rank": 7,
+          "gameId": "27546",
+          "gameName": "World of Tanks",
+          "viewerCount": 12955,
           "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Tanks",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-144x192.jpg"
         },
         {
-          "rank": 6,
+          "rank": 8,
           "gameId": "771448419",
           "gameName": "AION 2",
-          "viewerCount": 10330,
-          "broadcastCount": 5,
+          "viewerCount": 11066,
+          "broadcastCount": 3,
           "categoryUrl": "https://www.twitch.tv/directory/game/AION%202",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/771448419_IGDB-144x192.jpg"
         },
         {
-          "rank": 7,
-          "gameId": "19619",
-          "gameName": "Tibia",
-          "viewerCount": 9444,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 8,
-          "gameId": "1714980329",
-          "gameName": "Lockdown",
-          "viewerCount": 9353,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Lockdown",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1714980329-144x192.jpg"
-        },
-        {
           "rank": 9,
-          "gameId": "263490",
-          "gameName": "Rust",
-          "viewerCount": 6933,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Rust",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/263490_IGDB-144x192.jpg"
+          "gameId": "1753787976",
+          "gameName": "ROB RUN",
+          "viewerCount": 10650,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/ROB%20RUN",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1753787976_IGDB-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "27546",
-          "gameName": "World of Tanks",
-          "viewerCount": 5328,
+          "gameId": "19619",
+          "gameName": "Tibia",
+          "viewerCount": 7316,
           "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Tanks",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-144x192.jpg"
+          "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
