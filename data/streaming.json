@@ -109,97 +109,97 @@
     {
       "id": "twitch",
       "status": "ok",
-      "fetchedAt": "2027-01-02T01:35:42.663Z",
+      "fetchedAt": "2027-01-02T08:29:02.799Z",
       "rankings": [
         {
           "rank": 1,
           "gameId": "491931",
           "gameName": "Escape from Tarkov",
-          "viewerCount": 149038,
-          "broadcastCount": 16,
+          "viewerCount": 85898,
+          "broadcastCount": 15,
           "categoryUrl": "https://www.twitch.tv/directory/game/Escape%20from%20Tarkov",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-144x192.jpg"
         },
         {
           "rank": 2,
-          "gameId": "33214",
-          "gameName": "Fortnite",
-          "viewerCount": 38753,
-          "broadcastCount": 5,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Fortnite",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/33214-144x192.jpg"
+          "gameId": "1785311486",
+          "gameName": "Momotaro Dentetsu 2: Anata no Machi mo Kitto aru",
+          "viewerCount": 18984,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Momotaro%20Dentetsu%202%3A%20Anata%20no%20Machi%20mo%20Kitto%20aru",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1785311486_IGDB-144x192.jpg"
         },
         {
           "rank": 3,
-          "gameId": "460630",
-          "gameName": "Rainbow Six Siege",
-          "viewerCount": 33319,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Rainbow%20Six%20Siege",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/460630-144x192.jpg"
-        },
-        {
-          "rank": 4,
-          "gameId": "1867279146",
-          "gameName": "Grand Theft Auto VI",
-          "viewerCount": 21542,
-          "broadcastCount": 3,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20VI",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-144x192.jpg"
-        },
-        {
-          "rank": 5,
-          "gameId": "491487",
-          "gameName": "Dead by Daylight",
-          "viewerCount": 18399,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Dead%20by%20Daylight",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/491487-144x192.jpg"
-        },
-        {
-          "rank": 6,
           "gameId": "18122",
           "gameName": "World of Warcraft",
-          "viewerCount": 18357,
-          "broadcastCount": 3,
+          "viewerCount": 11303,
+          "broadcastCount": 4,
           "categoryUrl": "https://www.twitch.tv/directory/game/World%20of%20Warcraft",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/18122-144x192.jpg"
         },
         {
-          "rank": 7,
+          "rank": 4,
+          "gameId": "2012120513",
+          "gameName": "Where the Seeds Fall",
+          "viewerCount": 10249,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Where%20the%20Seeds%20Fall",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/2012120513_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 5,
+          "gameId": "851710069",
+          "gameName": "Silent Still",
+          "viewerCount": 10238,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Silent%20Still",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/851710069_IGDB-144x192.jpg"
+        },
+        {
+          "rank": 6,
           "gameId": "1702520304",
           "gameName": "Path of Exile 2",
-          "viewerCount": 14983,
+          "viewerCount": 9760,
           "broadcastCount": 3,
           "categoryUrl": "https://www.twitch.tv/directory/game/Path%20of%20Exile%202",
           "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1702520304_IGDB-144x192.jpg"
         },
         {
+          "rank": 7,
+          "gameId": "1983051829",
+          "gameName": "Abyssal Lapidary",
+          "viewerCount": 8066,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Abyssal%20Lapidary",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1983051829_IGDB-144x192.jpg"
+        },
+        {
           "rank": 8,
-          "gameId": "21779",
-          "gameName": "League of Legends",
-          "viewerCount": 13984,
-          "broadcastCount": 4,
-          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
+          "gameId": "1435206302",
+          "gameName": "Slay the Spire II",
+          "viewerCount": 8003,
+          "broadcastCount": 1,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Slay%20the%20Spire%20II",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/1435206302_IGDB-144x192.jpg"
         },
         {
           "rank": 9,
-          "gameId": "511399",
-          "gameName": "Super Mario Maker 2",
-          "viewerCount": 13854,
-          "broadcastCount": 1,
-          "categoryUrl": "https://www.twitch.tv/directory/game/Super%20Mario%20Maker%202",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/511399_IGDB-144x192.jpg"
+          "gameId": "19619",
+          "gameName": "Tibia",
+          "viewerCount": 6882,
+          "broadcastCount": 2,
+          "categoryUrl": "https://www.twitch.tv/directory/game/Tibia",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/19619_IGDB-144x192.jpg"
         },
         {
           "rank": 10,
-          "gameId": "123184772",
-          "gameName": "EA Sports FC 27",
-          "viewerCount": 12073,
-          "broadcastCount": 2,
-          "categoryUrl": "https://www.twitch.tv/directory/game/EA%20Sports%20FC%2027",
-          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/123184772_IGDB-144x192.jpg"
+          "gameId": "21779",
+          "gameName": "League of Legends",
+          "viewerCount": 6685,
+          "broadcastCount": 4,
+          "categoryUrl": "https://www.twitch.tv/directory/game/League%20of%20Legends",
+          "imageUrl": "https://static-cdn.jtvnw.net/ttv-boxart/21779-144x192.jpg"
         }
       ],
       "message": "상위 라이브 100개 표본을 게임별로 합산한 Top 10이다.",
